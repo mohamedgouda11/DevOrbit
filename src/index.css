@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* Theme tokens — used with class="dark" on <html> */
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-brand: #0d9488;
+  --color-brand-dark: #0f766e;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth antialiased;
+    font-family: var(--font-sans);
+  }
+  body {
+    @apply bg-slate-50 text-slate-900 transition-colors duration-300;
+  }
+  html.dark body {
+    @apply bg-slate-950 text-slate-100;
+  }
+  
+  /* RTL Support */
+  html[dir="rtl"] {
+    direction: rtl;
+  }
+  
+  html[dir="rtl"] body {
+    text-align: right;
+  }
+}
+
+/* Swiper pagination — visible on dark backgrounds */
+.swiper-pagination-bullet-active {
+  @apply bg-teal-600;
+}
+html.dark .swiper-pagination-bullet {
+  @apply bg-slate-500 opacity-70;
+}
+html.dark .swiper-pagination-bullet-active {
+  @apply bg-teal-400 opacity-100;
+}

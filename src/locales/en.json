@@ -1,0 +1,71 @@
+{
+  "navbar": {
+    "home": "Home",
+    "courses": "Courses",
+    "articles": "Articles",
+    "about": "About",
+    "dashboard": "Dashboard",
+    "admin": "Admin",
+    "login": "Log in",
+    "logout": "Logout",
+    "register": "Register"
+  },
+  "landing": {
+    "banner1": {
+      "title": "🚀 Master the fundamentals",
+      "description": "Build a strong foundation in web development with hands-on projects and expert guidance."
+    },
+    "banner2": {
+      "title": "📚 Learning Paths",
+      "description": "Follow hands-on paths from beginner to pro and build real project experience."
+    },
+    "bookSession": "Book Session",
+    "explorePaths": "Explore Paths",
+    "featuredCourses": "Featured courses",
+    "handPicked": "Hand-picked tracks updated regularly",
+    "learnersReview": "What learners say",
+    "aboutDevOrbit": "About DevOrbit",
+    "learnUnique": "Learn what makes our academy unique.",
+    "supportive": "A practical, supportive learning experience with real instructors, career coaching, and proven outcomes.",
+    "bullet1": "Project-based courses that build your portfolio.",
+    "bullet2": "Expert mentors and hands-on career support.",
+    "bullet3": "Flexible learning paths for beginners and advanced learners.",
+    "learnMore": "Learn more about us"
+  },
+  "courses": {
+    "title": "Courses",
+    "noCourses": "No courses available"
+  },
+  "articles": {
+    "title": "Articles",
+    "noArticles": "No articles available",
+    "readMore": "Read More"
+  },
+  "about": {
+    "title": "About Us",
+    "heading": "About DevOrbit Academy"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full Name",
+    "confirmPassword": "Confirm Password",
+    "submit": "Submit",
+    "alreadyHaveAccount": "Already have an account?",
+    "dontHaveAccount": "Don't have an account?"
+  },
+  "dashboard": {
+    "myDashboard": "My Dashboard",
+    "enrolledCourses": "Enrolled Courses"
+  },
+  "admin": {
+    "adminPanel": "Admin Panel",
+    "users": "Users",
+    "courses": "Courses",
+    "articles": "Articles",
+    "videos": "Videos",
+    "orders": "Orders"
+  }
+}
